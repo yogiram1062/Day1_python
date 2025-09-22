@@ -1,0 +1,23 @@
+Diya wants to know how the decimal digit values are performing in programming.could you please help her to learn the decimal formatting.
+
+Input Format
+
+input consists of float
+
+
+Output Format
+
+
+Sample Input 0
+
+45.3456
+Sample Output 0
+
+45.34
+45.35
+
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+import math
+a=float(input())
+print(f"{math.floor(a*100)/100:.2f}")
+print(f"{a:.2f}")
